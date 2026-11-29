@@ -1,0 +1,1 @@
+import {createClient} from '@supabase/supabase-js';export const db=createClient('https://lqkccxoqkhjsrkbzbqhy.supabase.co',"sb_publishable_KrN7Wtna0pSVXXmozhr-fA_0c9zr6Os",{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,storageKey:'sonrisa-patient-v1'}});export async function checked(p){const {data,error}=await p;if(error)throw error;return data;}
