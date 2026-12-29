@@ -16,3 +16,6 @@ La imagen de presentación proviene del repositorio anterior autorizado; confirm
 ## Desarrollo
 npm ci / npm test / npm run dev / npm run build.
 Solo claves publicables en el cliente. Datos de pacientes protegidos en el backend; no usar claves privadas.
+
+## Ficha odontológica (rama de revisión)
+El paso Datos incorpora la ficha de ingreso en español, sin firma electrónica. El envío de información voluntaria y la reserva se realizan en una única transacción mediante `karina_patient_booking_with_intake`. Requiere la migración `database/clinical_intake.sql` del repositorio del panel. No habilitar en producción hasta aprobar las pruebas de acceso, reserva y privacidad y confirmar el flujo con la clínica.
